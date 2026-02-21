@@ -1,0 +1,15 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+grpcio==1.60.0
+grpcio-tools==1.60.0
+strawberry-graphql[fastapi]==0.217.1
+pydantic==2.5.3
+opentelemetry-api==1.22.0
+opentelemetry-sdk==1.22.0
+opentelemetry-instrumentation-fastapi==0.43b0
+opentelemetry-instrumentation-grpc==0.43b0
+opentelemetry-instrumentation-sqlalchemy==0.43b0
+opentelemetry-exporter-otlp-proto-grpc==1.22.0
+opentelemetry-instrumentation-logging==0.43b0
+protobuf==4.25.2
+SQLAlchemy>=1.4,<2.2

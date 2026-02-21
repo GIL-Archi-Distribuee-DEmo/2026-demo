@@ -1,0 +1,59 @@
+syntax = "proto3";
+
+package supplier;
+
+service SupplierService {
+  rpc CreateSupplier(CreateSupplierRequest) returns (Supplier);
+  rpc GetSupplier(GetSupplierRequest) returns (Supplier);
+  rpc UpdateSupplier(UpdateSupplierRequest) returns (Supplier);
+  rpc DeleteSupplier(DeleteSupplierRequest) returns (DeleteSupplierResponse);
+  rpc ListSuppliers(ListSuppliersRequest) returns (ListSuppliersResponse);
+}
+
+message Supplier {
+  string id = 1;
+  string name = 2;
+  string address = 3;
+  string contact = 4;
+  string email = 5;
+  string created_at = 6;
+  string updated_at = 7;
+}
+
+message CreateSupplierRequest {
+  string name = 1;
+  string address = 2;
+  string contact = 3;
+  string email = 4;
+}
+
+message GetSupplierRequest {
+  string id = 1;
+}
+
+message UpdateSupplierRequest {
+  string id = 1;
+  string name = 2;
+  string address = 3;
+  string contact = 4;
+  string email = 5;
+}
+
+message DeleteSupplierRequest {
+  string id = 1;
+}
+
+message DeleteSupplierResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+message ListSuppliersRequest {
+  int32 limit = 1;
+  int32 offset = 2;
+}
+
+message ListSuppliersResponse {
+  repeated Supplier suppliers = 1;
+  int32 total = 2;
+}
